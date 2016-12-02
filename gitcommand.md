@@ -29,3 +29,7 @@ git commit -m "rollback single file"
 
 git show --name-only 查看修改的文件名
 
+
+参考资料
+
+http://blog.csdn.net/happylaoxu/article/details/45442759
