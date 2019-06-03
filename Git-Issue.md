@@ -9,7 +9,7 @@ dev  7356b88b00345435c115c5d6a9719e7873c73cbb
 
 1.checkout仓库
 
-git clone git@20.26.25.47:center/cust-center.git cust-center
+git clone git@XXXX:center/cust-center.git cust-center
 
 2.获取远程仓库featuer-201608分支和dev分支到本地对应的分支
 
